@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "DZD6aFKaySc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Kpill\\VisualStudioCodeProjects\\SecureBlog.CspDemo\\SecureBlog.CspDemo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Kpill\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.6\\microsoft.aspnetcore.openapi.9.0.6.nupkg.sha512",
+    "C:\\Users\\Kpill\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
